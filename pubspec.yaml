@@ -1,0 +1,39 @@
+name: athelytics
+description: "An AI-Powered Mobile Platform for Sports Talent Assessment."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Styling
+  google_fonts: ^6.2.1
+  percent_indicator: ^4.2.3
+
+  # State Management
+  provider: ^6.1.2
+
+  # Hardware & ML
+  camera: ^0.10.5+9
+  google_mlkit_pose_detection: ^0.11.0
+  permission_handler: ^11.3.1
+  video_player: ^2.10.0
+  image_picker: ^1.0.7
+  video_thumbnail: ^0.5.3
+
+  # Networking
+  http: ^1.2.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
